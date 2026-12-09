@@ -1,16 +1,17 @@
-## Hey Folks
+# Jayanth Velisala
 
-<!--
-**velisala535/Velisala535** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network Infrastructure & Automation Engineer**
 
-Here are some ideas to get you started:
+I use Python to automate the checks engineers run before and after a network change.
+My work includes validating branch connectivity during SD-WAN migrations and
+troubleshooting WAN circuits when routing or performance changes unexpectedly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+| Area | What I work with |
+|---|---|
+| Network automation | Python, Ansible, performance data collection |
+| Routing and WAN | BGP, OSPF, MPLS, Cisco Viptela SD-WAN |
+| Troubleshooting | Wireshark, NetFlow, fiber links and cross-connects |
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/jayanth-velisala)
