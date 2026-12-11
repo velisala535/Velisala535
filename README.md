@@ -31,6 +31,11 @@ and network reliability. Building reproducible automation
 frameworks for network change acceptance, regression
 testing and infrastructure validation.
 
+## Featured project
+
+I built a three-router lab to test how BGP and OSPF behave when routing breaks. My Python validator detected all eight expected failures during fault testing. After recovery, all 12 network checks passed.
+
+[Explore the routing lab, topology, and test results](https://github.com/velisala535/network-test-automation-framework)
 ## Engineering Highlights
 
 ![Tests](https://img.shields.io/badge/Local_Tests-24%2F24_Passed-success?style=for-the-badge)
