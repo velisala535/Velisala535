@@ -10,7 +10,7 @@ Routing & Switching | Network Reliability
 </p>
 
 <p align="center">
-San Francisco Bay Area, California, USA
+Bay Area, California, USA
 </p>
 
 <p align="center">
