@@ -33,6 +33,20 @@ CI/CD integration and infrastructure resilience.
 
 ## Core Technical Specializations
 
+## Interactive Engineering Dashboards
+
+Explore recorded network validation, failure detection,
+recovery benchmarks and software quality results.
+
+[![Python BGP OSPF](https://img.shields.io/badge/Python_BGP_OSPF-Engineering_Dashboard-0284C7?style=for-the-badge)](https://velisala535.github.io/network-test-automation-framework/live-routing-lab/network-assurance-dashboard.html)
+
+[![Data Center](https://img.shields.io/badge/Data_Center-Spine_Leaf_Dashboard-0284C7?style=for-the-badge)](https://velisala535.github.io/data-center-fabric-automation/fabric-dashboard.html)
+
+[![EVPN VXLAN](https://img.shields.io/badge/EVPN_VXLAN-Fabric_Dashboard-0284C7?style=for-the-badge)](https://velisala535.github.io/evpn-vxlan-fabric-automation/evpn-dashboard.html)
+
+*Dashboards present recorded laboratory evidence rather
+than real-time production monitoring.*
+
 ![Python](https://img.shields.io/badge/Python-Network_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![BGP](https://img.shields.io/badge/BGP-Routing_Engineering-00599C?style=for-the-badge)
 ![OSPF](https://img.shields.io/badge/OSPF-Network_Engineering-00599C?style=for-the-badge)
